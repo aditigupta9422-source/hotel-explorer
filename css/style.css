@@ -334,9 +334,12 @@ main {
 @keyframes rotate { to { transform: rotate(360deg); } }
 
 .hotel-grid {
-  display: grid;
   grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
   gap: 26px;
+  display: none;
+}
+.hotel-grid:not([hidden]) {
+  display: grid;
 }
 
 /* ----- Ticket-stub hotel card ----- */
@@ -498,11 +501,14 @@ main {
   inset: 0;
   background: rgba(16, 20, 58, 0.55);
   backdrop-filter: blur(3px);
-  display: flex;
   align-items: center;
   justify-content: center;
   padding: 24px;
   z-index: 100;
+  display: none;
+}
+.modal-overlay:not([hidden]) {
+  display: flex;
 }
 .modal {
   background: #fff;
