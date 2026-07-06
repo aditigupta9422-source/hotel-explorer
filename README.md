@@ -71,3 +71,5 @@ The visual direction is a "travel ledger / boarding pass" concept: a dark indigo
 hero evoke a night desk at a travel office, hotel cards are styled like ticket stubs with a
 dashed perforation, and each hotel's rating appears as a rotated brass passport-style stamp —
 tying the UI's signature visual element directly to the subject matter (travel, hotels, stays).
+
+
